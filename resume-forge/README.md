@@ -71,14 +71,5 @@ Contributions are welcome! Feel free to open issues or submit PRs.
 4. Push to the branch (`git push origin feature/amazing`)
 5. Open a Pull Request
 
-## 📄 License
 
-MIT © 2025 ResumeForge
 
----
-
-<div align="center">
-  <sub>Built with ❤️ for developers, by developers.</sub>
-  <br>
-  <sub>⭐ Star this repo if you find it useful!</sub>
-</div>
