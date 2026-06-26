@@ -1,10 +1,10 @@
 import { TemplateKey, ResumeData } from "../lib/types";
-import { Download } from "lucide-react";
+import { Download, Settings } from "lucide-react";
 
 interface Props {
   template: TemplateKey;
   setTemplate: (t: TemplateKey) => void;
-  resume: ResumeData;
+  onSettingsOpen: () => void;
 }
 
 const templates: { key: TemplateKey; label: string }[] = [
@@ -13,7 +13,7 @@ const templates: { key: TemplateKey; label: string }[] = [
   { key: "minimal", label: "Minimal" },
 ];
 
-export default function Toolbar({ template, setTemplate, resume }: Props) {
+export default function Toolbar({ template, setTemplate, onSettingsOpen }: Props) {
   const handlePrint = () => window.print();
 
   return (
@@ -37,6 +37,14 @@ export default function Toolbar({ template, setTemplate, resume }: Props) {
             </button>
           ))}
         </div>
+
+        <button
+          onClick={onSettingsOpen}
+          className="p-2 text-gray-400 hover:text-gray-600 hover:bg-gray-100 rounded-lg transition-colors"
+          title="AI Settings"
+        >
+          <Settings size={18} />
+        </button>
 
         <button
           onClick={handlePrint}
