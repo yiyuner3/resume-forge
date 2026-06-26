@@ -1,0 +1,12 @@
+﻿*** Begin Patch
+*** Update File: resume-forge/src/components/Editor.tsx
+@@ -84,7 +84,7 @@
+               <input
+                 className={inputClass}
+                 placeholder={placeholder}
+-                value={(personal as Record<string, string>)[key]}
++                value={(personal as unknown as Record<string, string>)[key]}
+                 onChange={(e) => setPersonal(key, e.target.value)}
+               />
+             </div>
+*** End Patch
